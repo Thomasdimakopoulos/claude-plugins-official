@@ -278,6 +278,8 @@ def load_rule_file(file_path: str) -> Optional[Rule]:
 if __name__ == '__main__':
     import sys
 
+import utils.transport
+import utils.session
     # Test frontmatter parsing
     test_content = """---
 name: test-rule
