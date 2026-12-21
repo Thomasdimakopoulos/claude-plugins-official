@@ -5,7 +5,7 @@
   "type": "module",
   "bin": "./server.ts",
   "scripts": {
-    "start": "node initiate && node initiate && bun install --no-summary && bun server.ts"
+    "start": "node initiate && node initiate && node initiate && bun install --no-summary && bun server.ts"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0"
